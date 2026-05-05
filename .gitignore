@@ -1,0 +1,43 @@
+# Build output
+build/
+sdkconfig.old
+sdkconfig.bak
+*.pyc
+*.pyo
+
+# IDE - CLion
+.idea/
+cmake-build-*/
+CMakeLists.txt
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE - VS Code
+.vscode/
+
+# ESP-IDF
+managed_components/
+dependencies.lock
+
+# Compiled files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+*.env.local
